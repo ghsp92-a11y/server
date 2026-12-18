@@ -1,7 +1,10 @@
 #!/bin/sh
 
 APP_HOME=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
-CLASSPATH="$APP_HOME/gradle/wrapper/gradle-wrapper.jar:$APP_HOME/gradle/wrapper/gradle-wrapper-shared-8.7.jar:$APP_HOME/gradle/wrapper/gradle-cli-8.7.jar:$APP_HOME/gradle/wrapper/gradle-base-services-8.7.jar"
+CLASSPATH=""
+for jar in "$APP_HOME"/gradle/wrapper/*.jar; do
+    CLASSPATH="${CLASSPATH:+$CLASSPATH:}$jar"
+done
 
 if [ -n "$JAVA_HOME" ] ; then
     JAVACMD="$JAVA_HOME/bin/java"
