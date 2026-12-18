@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:id="@+id/tvInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Escolha um resultado" android:padding="12dp" android:background="#222222" android:textColor="#FFFFFF" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp">
+        <Button android:id="@+id/btnUsePage" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="USAR ESTA PAGINA" />
+        <Button android:id="@+id/btnCancel" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Cancelar" android:layout_marginStart="8dp" />
+    </LinearLayout>
+    <WebView android:id="@+id/webView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>
