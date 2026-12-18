@@ -1,1 +1,0 @@
-# Android ProGuard rules.
